@@ -4,7 +4,7 @@ Source code, assignments, and course projects for the ten-session Modern AI Soft
 
 ## Labs
 
-- [Lab 01 - From Prompt to Running App](Lab01/README.md): build a Team Board through two independent Codex experiments, compare vague and structured prompts, test actual behavior, and investigate unsupported agent claims. Work is in progress; see the lab notes for verified results.
+- [Lab 01 - From Prompt to Running App](Lab01/README.md): two independent Codex experiments, an evidence-based prompt comparison, and a verified agent-assumption investigation. The structured and separately repaired vague versions each pass all 12 shared browser scenarios; the original vague result remains preserved. M0 team setup is tracked separately.
 - Lab02 through Lab10 will be added as their coursework is completed.
 
 ## Repository layout

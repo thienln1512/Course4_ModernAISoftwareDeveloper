@@ -42,7 +42,7 @@ Create a Pull Request with base `main` and compare set to the feature branch. De
 
 ## Lab 01 remote handoff
 
-The Lab 01 feature branch has not been pushed. GitHub CLI was not found in the current shell. After both experiments and verification are complete, review the file list, commits, tests, and outstanding issues with the student before running:
+Lab 01 work belongs on its feature branch. The student explicitly authorized completion and push on November 30, 2026. GitHub CLI was not found in the current shell; a supported authenticated API or the manual handoff below can be used for the Pull Request. Review the file list, commits, tests, and outstanding issues before running:
 
 ```powershell
 git push -u origin feature/lab01-from-prompt-to-running-app
@@ -54,4 +54,4 @@ After approval and a successful push, open the [Lab 01 comparison page](https://
 feat: complete Lab 01 - From Prompt to Running App
 ```
 
-The final description must cover both applications, lab deliverables, actual tests, limitations, and remaining manual checks. Prepare that description from the completed work. Do not publish a completion claim while Part B, comparison, and the hallucination investigation remain pending. Do not automatically merge.
+The final description must cover both applications, lab deliverables, actual tests, limitations, and remaining manual checks. Parts A-C now have implemented projects and recorded evidence, including a preserved initial vague result. Remaining manual work includes personal exit-ticket review and the M0 items above. Report the actual push and Pull Request result in the handoff; do not automatically merge.

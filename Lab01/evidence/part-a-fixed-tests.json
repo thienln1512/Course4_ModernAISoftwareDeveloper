@@ -1,0 +1,109 @@
+{
+    "browser":  "158.0.4370.45",
+    "results":  [
+                    {
+                        "id":  "TC01",
+                        "description":  "Application starts successfully",
+                        "status":  "PASS",
+                        "evidence":  "Opened the separately repaired HTML in Microsoft Edge; New task is visible."
+                    },
+                    {
+                        "id":  "TC02",
+                        "description":  "Exactly To do, Doing, and Done columns are displayed",
+                        "status":  "PASS",
+                        "evidence":  [
+                                         "To do",
+                                         "Doing",
+                                         "Done"
+                                     ]
+                    },
+                    {
+                        "id":  "TC03",
+                        "description":  "Create a task with a valid title",
+                        "status":  "PASS",
+                        "evidence":  {
+                                         "title":  "Write PRD draft",
+                                         "description":  "",
+                                         "assignee":  "Lan",
+                                         "due":  "",
+                                         "status":  "To do",
+                                         "priority":  "Medium",
+                                         "id":  "mx2ziv1yayjcwasxn5e",
+                                         "createdAt":  "2026-11-30T08:07:06.166Z"
+                                     }
+                    },
+                    {
+                        "id":  "TC04",
+                        "description":  "Create a task without an assignee",
+                        "status":  "PASS",
+                        "evidence":  "Task saved with an empty assignee and displays Unassigned."
+                    },
+                    {
+                        "id":  "TC05",
+                        "description":  "Reject an empty title",
+                        "status":  "PASS",
+                        "evidence":  "Please fill out this field."
+                    },
+                    {
+                        "id":  "TC06",
+                        "description":  "Reject a whitespace-only title",
+                        "status":  "PASS",
+                        "evidence":  "Enter a task title."
+                    },
+                    {
+                        "id":  "TC07",
+                        "description":  "Accept exactly 80 characters",
+                        "status":  "PASS",
+                        "evidence":  "An 80-character title was saved and rendered."
+                    },
+                    {
+                        "id":  "TC08",
+                        "description":  "Reject 81 characters",
+                        "status":  "PASS",
+                        "evidence":  "Rejected the overlength title."
+                    },
+                    {
+                        "id":  "TC09",
+                        "description":  "Move To do to Doing",
+                        "status":  "PASS",
+                        "evidence":  "Task moved to Doing."
+                    },
+                    {
+                        "id":  "TC10",
+                        "description":  "Move Doing to Done",
+                        "status":  "PASS",
+                        "evidence":  "Task moved from Doing to Done."
+                    },
+                    {
+                        "id":  "TC11",
+                        "description":  "Reload and verify persistence",
+                        "status":  "PASS",
+                        "evidence":  "The same task ID, title, assignee, and status survived reload."
+                    },
+                    {
+                        "id":  "TC12",
+                        "description":  "Verify task creation date",
+                        "status":  "PASS",
+                        "evidence":  {
+                                         "title":  "Dated task",
+                                         "description":  "",
+                                         "assignee":  "",
+                                         "due":  "",
+                                         "status":  "To do",
+                                         "priority":  "Medium",
+                                         "id":  "mx2zixpl3lru0pnknnh",
+                                         "createdAt":  "2026-11-30T08:07:09.609Z"
+                                     }
+                    },
+                    {
+                        "id":  "EXTRA01",
+                        "description":  "Move through the repaired Doing and Done statuses",
+                        "status":  "PASS",
+                        "evidence":  "Both status changes succeeded in the separately repaired three-column workflow."
+                    }
+                ],
+    "pageErrors":  [
+
+                   ],
+    "testedEntry":  "team-board-vague-fixed/index.html (file URL; machine-specific path omitted)"
+}
