@@ -1,0 +1,95 @@
+{
+    "browser":  "158.0.4370.45",
+    "results":  [
+                    {
+                        "id":  "TC01",
+                        "description":  "Application starts successfully",
+                        "status":  "PASS",
+                        "evidence":  "Opened the exact initial HTML in Microsoft Edge; New task is visible."
+                    },
+                    {
+                        "id":  "TC02",
+                        "description":  "Exactly To do, Doing, and Done columns are displayed",
+                        "status":  "FAIL",
+                        "evidence":  "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    \u0027To do\u0027,\n+   \u0027In progress\u0027,\n+   \u0027In review\u0027,\n-   \u0027Doing\u0027,\n    \u0027Done\u0027\n  ]\n"
+                    },
+                    {
+                        "id":  "TC03",
+                        "description":  "Create a task with a valid title",
+                        "status":  "PASS",
+                        "evidence":  {
+                                         "title":  "Write PRD draft",
+                                         "description":  "",
+                                         "assignee":  "Lan",
+                                         "due":  "",
+                                         "status":  "To do",
+                                         "priority":  "Medium",
+                                         "id":  "mx2z5xt8vsb730sdj7q"
+                                     }
+                    },
+                    {
+                        "id":  "TC04",
+                        "description":  "Create a task without an assignee",
+                        "status":  "PASS",
+                        "evidence":  "Task saved with an empty assignee and displays Unassigned."
+                    },
+                    {
+                        "id":  "TC05",
+                        "description":  "Reject an empty title",
+                        "status":  "PASS",
+                        "evidence":  "Please fill out this field."
+                    },
+                    {
+                        "id":  "TC06",
+                        "description":  "Reject a whitespace-only title",
+                        "status":  "PASS",
+                        "evidence":  "Enter a task title."
+                    },
+                    {
+                        "id":  "TC07",
+                        "description":  "Accept exactly 80 characters",
+                        "status":  "PASS",
+                        "evidence":  "An 80-character title was saved and rendered."
+                    },
+                    {
+                        "id":  "TC08",
+                        "description":  "Reject 81 characters",
+                        "status":  "FAIL",
+                        "evidence":  "Expected rejection; saved a task with title length 81.\n\n1 !== 0\n"
+                    },
+                    {
+                        "id":  "TC09",
+                        "description":  "Move To do to Doing",
+                        "status":  "FAIL",
+                        "evidence":  "Doing is unavailable; actual options: To do, In progress, In review, Done."
+                    },
+                    {
+                        "id":  "TC10",
+                        "description":  "Move Doing to Done",
+                        "status":  "FAIL",
+                        "evidence":  "Cannot establish a Doing task; actual options: To do, In progress, In review, Done."
+                    },
+                    {
+                        "id":  "TC11",
+                        "description":  "Reload and verify persistence",
+                        "status":  "PASS",
+                        "evidence":  "The same task ID, title, assignee, and status survived reload."
+                    },
+                    {
+                        "id":  "TC12",
+                        "description":  "Verify task creation date",
+                        "status":  "FAIL",
+                        "evidence":  "No creation date exists; saved keys: title, description, assignee, due, status, priority, id; card: Medium\nDated task\nUnassigned."
+                    },
+                    {
+                        "id":  "EXTRA01",
+                        "description":  "Move through the agent-selected In progress and Done statuses",
+                        "status":  "PASS",
+                        "evidence":  "Both status changes succeeded in the original four-column workflow."
+                    }
+                ],
+    "pageErrors":  [
+
+                   ],
+    "testedEntry":  "team-board-vague/index.html (file URL; machine-specific path omitted)"
+}
